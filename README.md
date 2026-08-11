@@ -1,4 +1,4 @@
-# CanvasHotPatch (fixed)
+# Canvas Folia Guard Remover (CanvasHotPatch fixed)
 
 > ⚠️ **聲明：這不是一個安全的做法，只是臨時性解決方案。**
 > 本專案使用 JVM agent 在類別載入時直接移除 Minecraft 伺服器核心的執行緒安全檢查（thread guard）。
